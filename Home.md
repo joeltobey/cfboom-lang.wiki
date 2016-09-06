@@ -4,7 +4,9 @@ The cfboom-lang module provides classes that are fundamental to the design of th
 
 ## Installation Instructions
 
-Just drop into your **modules** folder
+Just drop into your **modules** folder or use CommandBox to install
+
+`box install cfboom-lang`
 
 
 ## Object Methods
